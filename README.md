@@ -2,6 +2,10 @@
 
 Version 1.0.0
 
+[![Watch the Knossos overview on YouTube](docs/knossos-promo-1.0.0.jpg)](https://youtu.be/_7-ASYX00QQ)
+
+*Watch the 100-second overview on YouTube.*
+
 Knossos is the hands-on hacking lab and companion to Thomas Wilhelm's
 *Professional Penetration Testing* (3rd Edition): the containerizable majority of the
 course in a single, pinned, self-planting deploy. One command brings up the Knossos
